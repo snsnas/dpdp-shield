@@ -99,3 +99,5 @@ Before handling real personal data:
 ## Current limitations
 
 This is a runnable foundation, not a finished enterprise privacy product. The first detector is a small set of regex recognizers (not a Presidio-backed NER pipeline), and should not be treated as comprehensive PII discovery. The initial implementation uses in-memory metrics and an in-process encrypted token vault, has a simple environment-configured API-key map, and supports text chat only. It does not currently implement consent capture, data-principal request fulfillment, legal-basis assessment, persistent deletion workflows, streaming, tool calls, RAG ingestion or a durable audit store. The API intentionally does not automatically re-identify redacted values.
+
+![Dashboard](images/dashboard.jpeg)
